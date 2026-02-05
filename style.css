@@ -1,0 +1,184 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff7f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #ff5722;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+/* Transition + Transformation */
+nav a:hover {
+    background-color: #e64a19;
+    border-radius: 5px;
+    transform: scale(1.1);
+}
+
+/* ===== SECTIONS ===== */
+section {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid #ff5722;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    color: #ff5722;
+    margin-bottom: 10px;
+}
+
+/* ===== IMAGE ===== */
+img {
+    margin-top: 15px;
+    max-width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+/* Image hover effect */
+img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== LIST ===== */
+ul {
+    list-style-type: none;
+    margin-top: 15px;
+}
+
+ul li {
+    padding: 8px;
+    font-size: 18px;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th,
+table td {
+    border: 1px solid #ff5722;
+    padding: 10px;
+}
+
+table th {
+    background-color: #ff5722;
+    color: white;
+}
+
+/* ===== BUTTON ===== */
+button {
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+/* Button hover */
+button:hover {
+    background-color: #e64a19;
+    transform: scale(1.1);
+}
+
+/* ===== AUDIO & VIDEO ===== */
+audio,
+video {
+    margin-top: 15px;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #ff5722;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+.media-section {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 2px solid #f28b82;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.media-section h2 {
+  color: #e85d04;
+  margin-bottom: 10px;
+}
+
+.media-section p {
+  margin-bottom: 15px;
+}
+
+/* Audio */
+audio {
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Video */
+video {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 10px;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .media-section {
+    padding: 15px;
+  }
+
+  .media-section h2 {
+    font-size: 18px;
+  }
+}
